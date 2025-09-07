@@ -1,0 +1,15 @@
+ctransformers==0.2.5
+sentence-transformers==2.2.2
+pinecone
+langchain==0.0.225
+flask
+pypdf
+openai
+huggingface
+python-dotenv
+
+
+sentence-transformers==2.2.2
+transformers==4.38.2
+torch==2.2.2
+huggingface_hub==0.20.3
